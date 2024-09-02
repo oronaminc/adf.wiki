@@ -5,3 +5,5 @@
 <img width="446" alt="스크린샷 2024-08-30 오후 5 37 37" src="https://github.com/user-attachments/assets/3270b32c-4ee6-4e01-ad19-4e86ae2cf161">
 
 <img width="252" alt="스크린샷 2024-08-30 오후 5 37 46" src="https://github.com/user-attachments/assets/035d71b9-f4b9-46e7-a183-c1eb6e3b668d">
+
+![스크린샷 2024-09-02 오전 10 05 14](https://github.com/user-attachments/assets/3a14a0ab-686b-4c64-9ae1-0277994ee4c1)
