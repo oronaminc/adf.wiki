@@ -7,3 +7,5 @@
 <img width="252" alt="스크린샷 2024-08-30 오후 5 37 46" src="https://github.com/user-attachments/assets/035d71b9-f4b9-46e7-a183-c1eb6e3b668d">
 
 ![스크린샷 2024-09-02 오전 10 05 14](https://github.com/user-attachments/assets/3a14a0ab-686b-4c64-9ae1-0277994ee4c1)
+
+![스크린샷 2024-09-02 오전 10 08 09](https://github.com/user-attachments/assets/8329f180-3004-4336-b299-77c33d1b327d)
